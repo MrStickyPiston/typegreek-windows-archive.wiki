@@ -1,0 +1,1 @@
+Always download the latest release at [**releases**](https://github.com/MrStickyPiston/typegreek-windows/releases/latest).
