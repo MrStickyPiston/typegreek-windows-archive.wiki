@@ -9,5 +9,5 @@ This wiki is for the documentation of the program.
 Dit programma laat je grieks typen op een normaal toetsenbord.  
 Het programma is verkrijgbaar voor windows 10 en 11.  
   
-Op deze wiki-pagina staat de documentatie.
+Op deze wiki-pagina staat de documentatie.  
 [Alphabet en Accenten](https://github.com/MrStickyPiston/typegreek-windows/wiki/Typing-Greek)
