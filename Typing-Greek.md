@@ -1,4 +1,9 @@
 ### Alphabet
+The left side is the capital letter.
+The right side contains the key combination. A "+" means that you have to press both keys at the same time.  
+  
+Here is a table of the alphabet + keybinds:
+
 | Greek |Key(s)|
 |-------|-----|
 | Α     | a   |
@@ -26,8 +31,12 @@
 | Ψ     | p+s |
 | Ω     | o+m |
 ### Diacritics
-| Psili      | - | ἀ |
+A diacritic can be applied to a letter shortly after a letter is typed. Multiple can be on a letter and they can be cycled the key again. Order of diacritics does not matter.  
+  
+Here is a table of the standard diacritics:
+| Letter      | key | output |
 |------------|---|---|
+| Psili      | - | ἀ |
 | Dasia      | + | ἁ |
 | Acute      | / | ά |
 | Grave      | \ | ὰ |
