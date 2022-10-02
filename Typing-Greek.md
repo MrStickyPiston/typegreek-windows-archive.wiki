@@ -46,7 +46,7 @@ Here is a table of the standard diacritics:
 | Breve      | ( | ᾰ |
 | Sub. Iota  | ; | ᾳ |
 
-## Custom diacritic keybinds
+#### Custom diacritic keybinds
 You can set custom diacritic keybinds by pressing CTRL+SHIFT+ALT+Ε.
 A GUI like this will open:  
 ![image](https://user-images.githubusercontent.com/97804691/193466887-6560bf95-21d4-4dd7-8a18-2b4a69aaec28.png)  
