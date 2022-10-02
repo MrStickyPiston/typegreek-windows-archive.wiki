@@ -45,3 +45,12 @@ Here is a table of the standard diacritics:
 | Macron     | _ | ᾱ |
 | Breve      | ( | ᾰ |
 | Sub. Iota  | ; | ᾳ |
+
+## Custom diacritic keybinds
+You can set custom diacritic keybinds by pressing CTRL+SHIFT+ALT+Ε.
+A GUI like this will open:  
+![image](https://user-images.githubusercontent.com/97804691/193466887-6560bf95-21d4-4dd7-8a18-2b4a69aaec28.png)  
+Edit the diacritics by replacing the symbols with your own choice.
+When you are done you click "CHANGE" to change them.
+If you want to factory-reset the keybinds click "DEFAULT".
+If you want to cancel, click "CANCEL".
